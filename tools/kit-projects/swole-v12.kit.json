@@ -1,0 +1,1220 @@
+{
+ "format": "opencut-kit-project/1",
+ "projectName": "Swole Potato \u2014 V12 master (Kit EDL import)",
+ "source": {
+  "workdir": "/home/hatch/workspace/faceless-channels/avatar-doc-test/swole-master-work",
+  "edl": "assembly/EDL_V12.md",
+  "vo": "narration/voice-v12-full/wav/ + narration/vo-src/*.txt",
+  "note": "Video clips point at EDL source files with EDL windows as trims; rendered V12 segment clips do not exist yet."
+ },
+ "warnings": [
+  "seg 10 NEW Ch 2 bridge: slot is 5.7333s but source receipts/F1-teabag-montage-0m00-0m53.mp4 only yields 5.7300s \u2014 clip clamped, timeline stays gapless, master times drift by 0.003s from here",
+  "seg 12 NEW Ch 3 bridge: slot is 2.4333s but source receipts/F1-teabag-montage-0m00-0m53.mp4 only yields 2.4300s \u2014 clip clamped, timeline stays gapless, master times drift by 0.003s from here",
+  "seg 13 R1 RECEIPT full: slot is 50.0333s but source receipts/R1-steamroll-3m37-4m27.mp4 only yields 50.0000s \u2014 clip clamped, timeline stays gapless, master times drift by 0.033s from here",
+  "seg 14 Ch 3 react: slot is 8.7333s but source receipts/F3-screen-dark-4m41-4m57.mp4 only yields 8.7300s \u2014 clip clamped, timeline stays gapless, master times drift by 0.003s from here",
+  "seg 20 Ch 4 react: slot is 7.4667s but source receipts/F4-teabag-1m45-2m30.mp4 only yields 7.4600s \u2014 clip clamped, timeline stays gapless, master times drift by 0.007s from here",
+  "VO ch5 is PARTIAL (25.21 s of ~33.70 s): the ch5b rage line was refused by the voice pipeline and never generated (see narration/voice-v12-full/VO_MANIFEST_V12.md). The ch5 VO element covers only what exists; ~8.5 s of the ch5 block has no VO."
+ ],
+ "project": {
+  "metadata": {
+   "id": "b8b79c48-bc0b-51e5-afbb-7e5f340b6e18",
+   "name": "Swole Potato \u2014 V12 master (Kit EDL import)",
+   "duration": 50162000,
+   "createdAt": "2026-12-08T06:49:55.118826Z",
+   "updatedAt": "2026-12-08T06:49:55.118826Z"
+  },
+  "scenes": [
+   {
+    "id": "7482f9fe-14d1-58b3-b464-795310b71f90",
+    "name": "Main scene",
+    "isMain": true,
+    "tracks": {
+     "overlay": [],
+     "main": {
+      "id": "3050ac5e-1514-519d-babd-25d6bc664fab",
+      "name": "Main",
+      "type": "video",
+      "elements": [
+       {
+        "id": "f656c5a3-6701-5c6f-9bab-7d3f24436ff3",
+        "type": "video",
+        "mediaId": "34fc2aa7-5e0a-5e6e-9709-ef30ff7c419c",
+        "name": "01 \u00b7 CO flash \u2014 R2-damage-reduction-rey-5m05-6m47.mp4 \u00b7 VO Cold open: \"He copied a famous streamer.\"",
+        "duration": 600000,
+        "startTime": 0,
+        "trimStart": 9840000,
+        "trimEnd": 1800228,
+        "sourceDuration": 12240228,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "738e4998-0bc1-5e92-b3c8-23a1e4db9eb2",
+        "type": "video",
+        "mediaId": "bb6beeef-77e1-51e5-a929-9a5e4f5881ce",
+        "name": "02 \u00b7 v13 potato reveal \u2014 v13-v3.mp4 \u00b7 VO Cold open: \"He copied a famous streamer.\"",
+        "duration": 1200000,
+        "startTime": 600000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "12866b4c-f5e8-545e-8a35-e5fc2433f8cc",
+        "type": "video",
+        "mediaId": "8930753c-610d-55b1-9efa-2a352021d07c",
+        "name": "03 \u00b7 CO montage \u2014 F1-teabag-montage-0m00-0m53.mp4 \u00b7 VO Cold open: \"He copied a famous streamer.\"",
+        "duration": 1256000,
+        "startTime": 1800000,
+        "trimStart": 0,
+        "trimEnd": 5103954,
+        "sourceDuration": 6360354,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e93409fe-4857-5327-a7e7-e83e85340813",
+        "type": "video",
+        "mediaId": "29264d43-5732-5c6e-b6cb-c90b65436a40",
+        "name": "04 \u00b7 v14 side-by-side \u2014 v14-v3.mp4 \u00b7 VO Ch 1: \"Streaming is free.\"",
+        "duration": 1200000,
+        "startTime": 3056000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "6209dac2-0e8a-5a22-9c4b-df80030b371f",
+        "type": "video",
+        "mediaId": "ca7eac0f-f84e-5530-80e1-6dc025092d5f",
+        "name": "05 \u00b7 teabag counter \u2014 teabag-counter.mp4 \u00b7 VO Ch 1: \"Streaming is free.\"",
+        "duration": 1080000,
+        "startTime": 4256000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1080000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "24d6d935-aa31-5c7e-af00-a6851639a0e1",
+        "type": "video",
+        "mediaId": "8930753c-610d-55b1-9efa-2a352021d07c",
+        "name": "06 \u00b7 Ch 1 filler \u2014 F1-teabag-montage-0m00-0m53.mp4 \u00b7 VO Ch 1: \"Streaming is free.\"",
+        "duration": 2844000,
+        "startTime": 5336000,
+        "trimStart": 1256400,
+        "trimEnd": 2259954,
+        "sourceDuration": 6360354,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "25d782ba-d2e2-575c-adf2-e138429d7e3b",
+        "type": "video",
+        "mediaId": "ac18fe1c-0b9f-5631-9bca-8bbcd9fb9b5e",
+        "name": "07 \u00b7 chapter-02 card \u2014 chapter-02-v3.mp4 \u00b7 VO Ch 2: \"Aysoka had been gone for over a year.\"",
+        "duration": 600000,
+        "startTime": 8180000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "2a334487-1688-59c9-bde3-994f55b2a6bd",
+        "type": "video",
+        "mediaId": "cb9cbb28-f045-5563-9d44-3d32f55c5b50",
+        "name": "08 \u00b7 \"1v1 me\" moment \u2014 F2-1v1me-0m53-1m03.mp4 \u00b7 VO Ch 2: \"Aysoka had been gone for over a year.\"",
+        "duration": 1200000,
+        "startTime": 8780000,
+        "trimStart": 0,
+        "trimEnd": 1200,
+        "sourceDuration": 1201200,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "d6555744-9bf9-50ba-bc10-ab69cacd41d8",
+        "type": "video",
+        "mediaId": "4d91c422-ec4b-5bda-bc5c-7f6e1f99aa6b",
+        "name": "09 \u00b7 chat-ignored graphic \u2014 chat-ignored.mp4 \u00b7 VO Ch 2: \"Aysoka had been gone for over a year.\"",
+        "duration": 1200000,
+        "startTime": 9980000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "c01b61eb-c701-5364-94cb-61a7add3efdc",
+        "type": "video",
+        "mediaId": "8930753c-610d-55b1-9efa-2a352021d07c",
+        "name": "10 \u00b7 NEW Ch 2 bridge \u2014 F1-teabag-montage-0m00-0m53.mp4 \u00b7 VO Ch 2: \"Aysoka had been gone for over a year.\"",
+        "duration": 687600,
+        "startTime": 11180000,
+        "trimStart": 4100400,
+        "trimEnd": 1572354,
+        "sourceDuration": 6360354,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "3a853c26-ba6b-5cd2-9037-500eaaa92e6f",
+        "type": "video",
+        "mediaId": "4c9427e5-3983-5dac-b7cd-8057aefb5cca",
+        "name": "11 \u00b7 chapter-03 card \u2014 chapter-03-v3.mp4 \u00b7 VO Ch 3a: \"The one vee one finally happened.\"",
+        "duration": 600000,
+        "startTime": 11867600,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "d71abeba-68d2-515b-830c-1fb2cf0a5143",
+        "type": "video",
+        "mediaId": "8930753c-610d-55b1-9efa-2a352021d07c",
+        "name": "12 \u00b7 NEW Ch 3 bridge \u2014 F1-teabag-montage-0m00-0m53.mp4 \u00b7 VO Ch 3a: \"The one vee one finally happened.\"",
+        "duration": 291600,
+        "startTime": 12467600,
+        "trimStart": 4788000,
+        "trimEnd": 1280754,
+        "sourceDuration": 6360354,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e97c1e3e-16ff-5d3e-a683-9282d891c70c",
+        "type": "video",
+        "mediaId": "9148af2c-2713-5dd9-9820-00ff15ce6520",
+        "name": "13 \u00b7 R1 RECEIPT full \u2014 R1-steamroll-3m37-4m27.mp4 \u00b7 Receipt (own audio, music muted)",
+        "duration": 6000000,
+        "startTime": 12759200,
+        "trimStart": 0,
+        "trimEnd": 1996,
+        "sourceDuration": 6001996,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "52556572-8526-54bd-8d2b-8d5def48b233",
+        "type": "video",
+        "mediaId": "21587ef5-2c92-500d-b772-6cabb0468437",
+        "name": "14 \u00b7 Ch 3 react \u2014 F3-screen-dark-4m41-4m57.mp4 \u00b7 VO Ch 3b: \"Twenty seconds.\"",
+        "duration": 1047600,
+        "startTime": 18759200,
+        "trimStart": 0,
+        "trimEnd": 876240,
+        "sourceDuration": 1923840,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "44e3611a-3852-5255-a925-997896f20324",
+        "type": "video",
+        "mediaId": "9f2bbced-8c2a-5ba4-90dc-843500d36721",
+        "name": "15 \u00b7 chapter-04 card \u2014 chapter-04-v3.mp4 \u00b7 VO Ch 4a: \"Then his screen went dark.\"",
+        "duration": 600000,
+        "startTime": 19806800,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "698a4581-ec2e-5d5f-848d-107fb2bb5b61",
+        "type": "video",
+        "mediaId": "21587ef5-2c92-500d-b772-6cabb0468437",
+        "name": "16 \u00b7 screen dark \u2014 F3-screen-dark-4m41-4m57.mp4 \u00b7 VO Ch 4a: \"Then his screen went dark.\"",
+        "duration": 876000,
+        "startTime": 20406800,
+        "trimStart": 1047600,
+        "trimEnd": 240,
+        "sourceDuration": 1923840,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "8bc5e744-86de-52d8-9c50-bcd864c05f2f",
+        "type": "video",
+        "mediaId": "d763096f-70b3-5bb1-a540-ebe8fdcbdf2b",
+        "name": "17 \u00b7 Ch 4 setup tail \u2014 F4-teabag-1m45-2m30.mp4 \u00b7 VO Ch 4a: \"Then his screen went dark.\"",
+        "duration": 644000,
+        "startTime": 21282800,
+        "trimStart": 0,
+        "trimEnd": 4756996,
+        "sourceDuration": 5401396,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "ca0ca85c-ce8b-5b8a-8c87-66fee1e6557e",
+        "type": "video",
+        "mediaId": "34fc2aa7-5e0a-5e6e-9709-ef30ff7c419c",
+        "name": "18 \u00b7 R2 RECEIPT full \u2014 R2-damage-reduction-rey-5m05-6m47.mp4 \u00b7 Receipt (own audio, music muted)",
+        "duration": 12240000,
+        "startTime": 21926800,
+        "trimStart": 0,
+        "trimEnd": 228,
+        "sourceDuration": 12240228,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "4dd8e884-9e8b-577b-bb5d-c567f748f5d9",
+        "type": "video",
+        "mediaId": "2f1a1fc5-5b30-5474-8e74-5c1958018a85",
+        "name": "19 \u00b7 R3 RECEIPT full \u2014 R3-anakin-glitch-7m19-7m59.mp4 \u00b7 Receipt (own audio, music muted)",
+        "duration": 4800000,
+        "startTime": 34166800,
+        "trimStart": 0,
+        "trimEnd": 796,
+        "sourceDuration": 4800796,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "d882a9d8-302a-5a58-8211-a197a0ee9cc2",
+        "type": "video",
+        "mediaId": "d763096f-70b3-5bb1-a540-ebe8fdcbdf2b",
+        "name": "20 \u00b7 Ch 4 react \u2014 F4-teabag-1m45-2m30.mp4 \u00b7 VO Ch 4b: \"Controller thrown.\"",
+        "duration": 895200,
+        "startTime": 38966800,
+        "trimStart": 644400,
+        "trimEnd": 3861796,
+        "sourceDuration": 5401396,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "819a4b65-aefb-5b25-8db9-33c57a28c36b",
+        "type": "video",
+        "mediaId": "6d0b2b76-bf15-5f3d-bfad-96302be35086",
+        "name": "21 \u00b7 chapter-05 card \u2014 chapter-05-v3.mp4 \u00b7 VO Ch 5: \"Here is the part nobody expected.\"",
+        "duration": 600000,
+        "startTime": 39862000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "f9f51e56-c36f-5d81-9ead-b51349ac616f",
+        "type": "video",
+        "mediaId": "9ef1310f-e6da-5fda-bb06-cd402836c11c",
+        "name": "22 \u00b7 PSN card \u2014 psn-v3.mp4 \u00b7 VO Ch 5: \"Here is the part nobody expected.\"",
+        "duration": 1080000,
+        "startTime": 40462000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1080000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "95f8f165-40da-59df-acac-43f00bfb350f",
+        "type": "video",
+        "mediaId": "d763096f-70b3-5bb1-a540-ebe8fdcbdf2b",
+        "name": "23 \u00b7 Ch 5 filler \u2014 F4-teabag-1m45-2m30.mp4 \u00b7 VO Ch 5: \"Here is the part nobody expected.\"",
+        "duration": 2384000,
+        "startTime": 41542000,
+        "trimStart": 1539600,
+        "trimEnd": 1477396,
+        "sourceDuration": 5401396,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "3f921f10-5eaa-5ccc-8818-937131c4d8df",
+        "type": "video",
+        "mediaId": "1fb33b43-9b12-58e7-943b-a1c08f217807",
+        "name": "24 \u00b7 chapter-06 card \u2014 chapter-06-v3.mp4 \u00b7 VO Ch 6: \"Penguinz Zero called it a masterclass in what not to do.\"",
+        "duration": 600000,
+        "startTime": 43926000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "2dae7624-8f52-5162-bde7-cecd9cc2279b",
+        "type": "video",
+        "mediaId": "ebc73279-434e-51a3-8a44-3d6f9522c7f7",
+        "name": "25 \u00b7 mistake checklist \u2014 checklist-v3.mp4 \u00b7 VO Ch 6: \"Penguinz Zero called it a masterclass in what not to do.\"",
+        "duration": 1200000,
+        "startTime": 44526000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "8214c052-c243-5077-93eb-ea2796deaa49",
+        "type": "video",
+        "mediaId": "d763096f-70b3-5bb1-a540-ebe8fdcbdf2b",
+        "name": "26 \u00b7 Ch 6 filler \u2014 F4-teabag-1m45-2m30.mp4 \u00b7 VO Ch 6: \"Penguinz Zero called it a masterclass in what not to do.\"",
+        "duration": 1476000,
+        "startTime": 45726000,
+        "trimStart": 3924000,
+        "trimEnd": 1396,
+        "sourceDuration": 5401396,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "79a26e58-2be4-5c51-a8b7-cd9047714b00",
+        "type": "video",
+        "mediaId": "64a47dde-c82c-5ea8-a2d0-30fb27c9441d",
+        "name": "27 \u00b7 chapter-07 card \u2014 chapter-07-v3.mp4 \u00b7 VO Ch 7: \"So what actually beat Swole Potato?\"",
+        "duration": 600000,
+        "startTime": 47202000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "a93878be-7e81-5dd6-b2dc-245e1beeccbd",
+        "type": "video",
+        "mediaId": "dc35d8b2-e544-547e-afd2-07e775d6ac50",
+        "name": "28 \u00b7 end card + freeze \u2014 end-card.mp4 \u00b7 VO Ch 7: \"So what actually beat Swole Potato?\"",
+        "duration": 1200000,
+        "startTime": 47802000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "274b7fa5-2712-56e5-9840-77cd17b22549",
+        "type": "image",
+        "mediaId": "609d05c9-9885-5a5f-8d19-1cca12d1def1",
+        "name": "28b \u00b7 End-card freeze \u2014 last frame held 9.67 s",
+        "duration": 1160000,
+        "startTime": 49002000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       }
+      ],
+      "muted": false,
+      "hidden": false
+     },
+     "audio": [
+      {
+       "id": "8522baa3-b9fa-5a01-bdec-3123fc5a0bf0",
+       "name": "VO",
+       "type": "audio",
+       "elements": [
+        {
+         "id": "2170ea77-4f67-53b1-9aca-1036cfb4b993",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "53e92e6e-5534-5e1b-91a3-ed1f72480dbc",
+         "name": "VO CO \u2014 \"He copied a famous streamer.\"",
+         "duration": 3016800,
+         "startTime": 0,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 3016800,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "27cc9a78-b1ff-5721-9cca-aac44e35cdd8",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "ba791dfc-1573-5265-9753-9656a847ff22",
+         "name": "VO CH1 \u2014 \"Streaming is free.\"",
+         "duration": 5082000,
+         "startTime": 3056000,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 5082000,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "28d5dc4e-68c5-5cf2-a7ff-5a726246e64b",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "14ae7952-01d5-5ce8-b316-a614065ec936",
+         "name": "VO CH2 \u2014 \"Aysoka had been gone for over a year.\"",
+         "duration": 3646800,
+         "startTime": 8180000,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 3646800,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "eddf8751-b9d7-5864-8bef-9be3fef0735d",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "124fe54a-27c3-5368-9be8-7fded53b22a7",
+         "name": "VO CH3A \u2014 \"The one vee one finally happened.\"",
+         "duration": 850800,
+         "startTime": 11867600,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 850800,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "c77fd999-db75-5aa1-a15e-7e93fa25a458",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "531e5360-0b84-5915-a5c6-efb7cf145b9b",
+         "name": "VO CH3B \u2014 \"Twenty seconds.\"",
+         "duration": 1008000,
+         "startTime": 18759200,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 1008000,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "658370ee-f1a7-5316-93cb-8b3cc48023ab",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "ee5994bd-4104-58d8-ba74-4491dbe30ffc",
+         "name": "VO CH4A \u2014 \"Then his screen went dark.\"",
+         "duration": 2079600,
+         "startTime": 19806800,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 2079600,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "b7c77b99-16e0-5b11-b524-327738aee27e",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "cbe50bcc-0e1a-5539-ad5e-d3ee73e3990f",
+         "name": "VO CH4B \u2014 \"Controller thrown.\"",
+         "duration": 853200,
+         "startTime": 38966800,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 853200,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "7cf0d94a-7c69-5bb5-ac54-9b9413b44821",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "479dfec1-54dc-5049-b40b-b188fbf9fd26",
+         "name": "VO CH5 \u2014 \"Here is the part nobody expected.\"",
+         "duration": 3025200,
+         "startTime": 39862000,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 3025200,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "c590b4ea-3135-550a-b11e-71e2e7ce2c0a",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "c54b6178-6216-56c4-a6e6-02f5e475602f",
+         "name": "VO CH6 \u2014 \"Penguinz Zero called it a masterclass in what not to do.\"",
+         "duration": 3246000,
+         "startTime": 43926000,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 3246000,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "b6b079eb-a342-5343-a3cc-ba5fdc4bcafe",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "14b5befa-9569-5d57-b8d3-b378a288b35c",
+         "name": "VO CH7 \u2014 \"So what actually beat Swole Potato?\"",
+         "duration": 2798400,
+         "startTime": 47322000,
+         "trimStart": 0,
+         "trimEnd": 0,
+         "sourceDuration": 2798400,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        }
+       ],
+       "muted": false
+      },
+      {
+       "id": "b3f228c3-3809-5f04-9d9f-9653bc0b593e",
+       "name": "Music",
+       "type": "audio",
+       "elements": [
+        {
+         "id": "d4c814e0-1c83-55cc-9c53-50a97042a79c",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "638dfe6e-4f93-5903-b4b0-46a9e727c0b7",
+         "name": "Music bed \u2014 11 min bed under VO (muted under receipts in mix)",
+         "duration": 50162000,
+         "startTime": 0,
+         "trimStart": 0,
+         "trimEnd": 29038000,
+         "sourceDuration": 79200000,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        }
+       ],
+       "muted": false
+      }
+     ]
+    },
+    "bookmarks": [],
+    "createdAt": "2026-12-08T06:49:55.118826Z",
+    "updatedAt": "2026-12-08T06:49:55.118826Z"
+   }
+  ],
+  "currentSceneId": "7482f9fe-14d1-58b3-b464-795310b71f90",
+  "settings": {
+   "fps": {
+    "numerator": 30,
+    "denominator": 1
+   },
+   "canvasSize": {
+    "width": 1920,
+    "height": 1080
+   },
+   "canvasSizeMode": "preset",
+   "lastCustomCanvasSize": null,
+   "originalCanvasSize": null,
+   "background": {
+    "type": "color",
+    "color": "#000000"
+   }
+  },
+  "version": 31
+ },
+ "media": [
+  {
+   "mediaId": "124fe54a-27c3-5368-9be8-7fded53b22a7",
+   "fileName": "vo-ch3a-setup.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch3a-setup.wav",
+   "durationSec": 7.09,
+   "width": null,
+   "height": null,
+   "sizeBytes": 340398
+  },
+  {
+   "mediaId": "14ae7952-01d5-5ce8-b316-a614065ec936",
+   "fileName": "vo-ch2.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch2.wav",
+   "durationSec": 30.39,
+   "width": null,
+   "height": null,
+   "sizeBytes": 1458798
+  },
+  {
+   "mediaId": "14b5befa-9569-5d57-b8d3-b378a288b35c",
+   "fileName": "vo-ch7.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch7.wav",
+   "durationSec": 23.32,
+   "width": null,
+   "height": null,
+   "sizeBytes": 1119438
+  },
+  {
+   "mediaId": "1fb33b43-9b12-58e7-943b-a1c08f217807",
+   "fileName": "chapter-06-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/chapter-06-v3.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1097095
+  },
+  {
+   "mediaId": "21587ef5-2c92-500d-b772-6cabb0468437",
+   "fileName": "F3-screen-dark-4m41-4m57.mp4",
+   "type": "video",
+   "sourcePath": "receipts/F3-screen-dark-4m41-4m57.mp4",
+   "durationSec": 16.032,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2185016
+  },
+  {
+   "mediaId": "29264d43-5732-5c6e-b6cb-c90b65436a40",
+   "fileName": "v14-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/v14-v3.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1707975
+  },
+  {
+   "mediaId": "2f1a1fc5-5b30-5474-8e74-5c1958018a85",
+   "fileName": "R3-anakin-glitch-7m19-7m59.mp4",
+   "type": "video",
+   "sourcePath": "receipts/R3-anakin-glitch-7m19-7m59.mp4",
+   "durationSec": 40.007,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 46930967
+  },
+  {
+   "mediaId": "34fc2aa7-5e0a-5e6e-9709-ef30ff7c419c",
+   "fileName": "R2-damage-reduction-rey-5m05-6m47.mp4",
+   "type": "video",
+   "sourcePath": "receipts/R2-damage-reduction-rey-5m05-6m47.mp4",
+   "durationSec": 102.002,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 99390200
+  },
+  {
+   "mediaId": "479dfec1-54dc-5049-b40b-b188fbf9fd26",
+   "fileName": "vo-ch5-PARTIAL.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch5-PARTIAL.wav",
+   "durationSec": 25.21,
+   "width": null,
+   "height": null,
+   "sizeBytes": 1210158
+  },
+  {
+   "mediaId": "4c9427e5-3983-5dac-b7cd-8057aefb5cca",
+   "fileName": "chapter-03-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/chapter-03-v3.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1172209
+  },
+  {
+   "mediaId": "4d91c422-ec4b-5bda-bc5c-7f6e1f99aa6b",
+   "fileName": "chat-ignored.mp4",
+   "type": "video",
+   "sourcePath": "graphics/chat-ignored/chat-ignored.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1664088
+  },
+  {
+   "mediaId": "531e5360-0b84-5915-a5c6-efb7cf145b9b",
+   "fileName": "vo-ch3b-react.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch3b-react.wav",
+   "durationSec": 8.4,
+   "width": null,
+   "height": null,
+   "sizeBytes": 403278
+  },
+  {
+   "mediaId": "53e92e6e-5534-5e1b-91a3-ed1f72480dbc",
+   "fileName": "vo-co.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-co.wav",
+   "durationSec": 25.14,
+   "width": null,
+   "height": null,
+   "sizeBytes": 1206798
+  },
+  {
+   "mediaId": "609d05c9-9885-5a5f-8d19-1cca12d1def1",
+   "fileName": "swole-endcard-freeze.png",
+   "type": "image",
+   "sourcePath": "tools/kit-projects/media/swole-endcard-freeze.png (generated)",
+   "durationSec": 0.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 699541
+  },
+  {
+   "mediaId": "638dfe6e-4f93-5903-b4b0-46a9e727c0b7",
+   "fileName": "music-bed-11min.wav",
+   "type": "audio",
+   "sourcePath": "narration/music-bed-11min.wav",
+   "durationSec": 660.0,
+   "width": null,
+   "height": null,
+   "sizeBytes": 126720078
+  },
+  {
+   "mediaId": "64a47dde-c82c-5ea8-a2d0-30fb27c9441d",
+   "fileName": "chapter-07-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/chapter-07-v3.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 913014
+  },
+  {
+   "mediaId": "6d0b2b76-bf15-5f3d-bfad-96302be35086",
+   "fileName": "chapter-05-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/chapter-05-v3.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 996854
+  },
+  {
+   "mediaId": "8930753c-610d-55b1-9efa-2a352021d07c",
+   "fileName": "F1-teabag-montage-0m00-0m53.mp4",
+   "type": "video",
+   "sourcePath": "receipts/F1-teabag-montage-0m00-0m53.mp4",
+   "durationSec": 53.003,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 45219245
+  },
+  {
+   "mediaId": "9148af2c-2713-5dd9-9820-00ff15ce6520",
+   "fileName": "R1-steamroll-3m37-4m27.mp4",
+   "type": "video",
+   "sourcePath": "receipts/R1-steamroll-3m37-4m27.mp4",
+   "durationSec": 50.017,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 52916303
+  },
+  {
+   "mediaId": "9ef1310f-e6da-5fda-bb06-cd402836c11c",
+   "fileName": "psn-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/psn-v3.mp4",
+   "durationSec": 9.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1282367
+  },
+  {
+   "mediaId": "9f2bbced-8c2a-5ba4-90dc-843500d36721",
+   "fileName": "chapter-04-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/chapter-04-v3.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 756799
+  },
+  {
+   "mediaId": "ac18fe1c-0b9f-5631-9bca-8bbcd9fb9b5e",
+   "fileName": "chapter-02-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/chapter-02-v3.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 911228
+  },
+  {
+   "mediaId": "ba791dfc-1573-5265-9753-9656a847ff22",
+   "fileName": "vo-ch1.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch1.wav",
+   "durationSec": 42.35,
+   "width": null,
+   "height": null,
+   "sizeBytes": 2032878
+  },
+  {
+   "mediaId": "bb6beeef-77e1-51e5-a929-9a5e4f5881ce",
+   "fileName": "v13-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/v13-v3.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4042254
+  },
+  {
+   "mediaId": "c54b6178-6216-56c4-a6e6-02f5e475602f",
+   "fileName": "vo-ch6.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch6.wav",
+   "durationSec": 27.05,
+   "width": null,
+   "height": null,
+   "sizeBytes": 1298478
+  },
+  {
+   "mediaId": "ca7eac0f-f84e-5530-80e1-6dc025092d5f",
+   "fileName": "teabag-counter.mp4",
+   "type": "video",
+   "sourcePath": "graphics/teabag-counter/teabag-counter.mp4",
+   "durationSec": 9.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1515588
+  },
+  {
+   "mediaId": "cb9cbb28-f045-5563-9d44-3d32f55c5b50",
+   "fileName": "F2-1v1me-0m53-1m03.mp4",
+   "type": "video",
+   "sourcePath": "receipts/F2-1v1me-0m53-1m03.mp4",
+   "durationSec": 10.01,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 5121571
+  },
+  {
+   "mediaId": "cbe50bcc-0e1a-5539-ad5e-d3ee73e3990f",
+   "fileName": "vo-ch4b-react.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch4b-react.wav",
+   "durationSec": 7.11,
+   "width": null,
+   "height": null,
+   "sizeBytes": 341358
+  },
+  {
+   "mediaId": "d763096f-70b3-5bb1-a540-ebe8fdcbdf2b",
+   "fileName": "F4-teabag-1m45-2m30.mp4",
+   "type": "video",
+   "sourcePath": "receipts/F4-teabag-1m45-2m30.mp4",
+   "durationSec": 45.012,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 34579719
+  },
+  {
+   "mediaId": "dc35d8b2-e544-547e-afd2-07e775d6ac50",
+   "fileName": "end-card.mp4",
+   "type": "video",
+   "sourcePath": "graphics/end-card/end-card.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2097106
+  },
+  {
+   "mediaId": "ebc73279-434e-51a3-8a44-3d6f9522c7f7",
+   "fileName": "checklist-v3.mp4",
+   "type": "video",
+   "sourcePath": "graphics-v3/checklist-v3.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2014943
+  },
+  {
+   "mediaId": "ee5994bd-4104-58d8-ba74-4491dbe30ffc",
+   "fileName": "vo-ch4a.wav",
+   "type": "audio",
+   "sourcePath": "narration/voice-v12-full/wav/vo-ch4a.wav",
+   "durationSec": 17.33,
+   "width": null,
+   "height": null,
+   "sizeBytes": 831918
+  }
+ ]
+}

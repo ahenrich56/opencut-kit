@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","buildCommand":"bun run build","framework":"nextjs","installCommand":"cd ../.. && bun install"}

@@ -1,0 +1,3617 @@
+{
+ "format": "opencut-kit-project/1",
+ "projectName": "Cuffem \u2014 master (Kit EDL import)",
+ "source": {
+  "workdir": "/home/hatch/workspace/faceless-channels/avatar-doc-test/cuffem-master-work",
+  "edl": "assembly/edl.json + assembly/measured_boundaries.json",
+  "vo": "assembly/build_master.py VO_SLICES + assembly/placed/*.wav + assembly/vo_sentences.json",
+  "note": "Video clips are the 68 rendered segment files; VO and receipt audio are the pre-cut placed WAVs at their build_master.py offsets."
+ },
+ "warnings": [],
+ "project": {
+  "metadata": {
+   "id": "1a348277-a1e0-5ce7-ac93-e8e25445a87b",
+   "name": "Cuffem \u2014 master (Kit EDL import)",
+   "duration": 108527805,
+   "createdAt": "2026-12-08T06:50:59.931290Z",
+   "updatedAt": "2026-12-08T06:50:59.931290Z"
+  },
+  "scenes": [
+   {
+    "id": "50f2bc23-5ef3-5c2d-a944-76fb10b103f0",
+    "name": "Main scene",
+    "isMain": true,
+    "tracks": {
+     "overlay": [],
+     "main": {
+      "id": "6ca07541-3c61-5f4e-ac94-7d6eaef7ff6c",
+      "name": "Main",
+      "type": "video",
+      "elements": [
+       {
+        "id": "7208a80d-eeae-517f-bfc1-5229fca79f63",
+        "type": "video",
+        "mediaId": "0e9dc762-b6ee-5317-a429-5564c4988e0b",
+        "name": "01 \u00b7 01_co_flash [receipt] \u2014 \"He roasted every streamer on the internet.\"",
+        "duration": 840000,
+        "startTime": 0,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 840000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "3131fe5a-b9a4-5bd9-a8ed-1a18a57f4dca",
+        "type": "video",
+        "mediaId": "ed4c1b23-ec83-547f-8eb9-9fcc001c32c3",
+        "name": "02 \u00b7 02_co_wheel [graphic] \u2014 \"And the wildest part?\"",
+        "duration": 1200000,
+        "startTime": 840000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e5925865-9fdc-5cbe-a4e9-054672930df2",
+        "type": "video",
+        "mediaId": "b67758bd-06e0-58a3-b925-32be91de21c9",
+        "name": "03 \u00b7 03_co_monster [special] \u2014 \"His name is Cuff-em.\"",
+        "duration": 716000,
+        "startTime": 2040000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 716000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "3b9caaa3-cc72-5d03-a7af-2f293e6cbf61",
+        "type": "video",
+        "mediaId": "243401e1-5d93-531d-a43a-d82580389220",
+        "name": "04 \u00b7 04_co_black [black] \u2014 \"But there's one week where the jokes stopped being funn\u2026\"",
+        "duration": 400000,
+        "startTime": 2756000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 400000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "809ae4ac-2680-524f-af3e-e25aa51e073e",
+        "type": "video",
+        "mediaId": "50f31c85-1531-5e16-9de3-53c7545cee38",
+        "name": "05 \u00b7 05_ch01_card [graphic] \u2014 \"Cuff-em started on Twitch in 2019.\"",
+        "duration": 600000,
+        "startTime": 3156000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "239b9642-3189-5bd4-b6c7-5529beeaab32",
+        "type": "video",
+        "mediaId": "c41cbfb4-b0b9-51bd-90bf-e2216017a72c",
+        "name": "06 \u00b7 06_ch1_monster_br [broll] \u2014 \"Then he moved to Kick, into Adin Ross's circle.\"",
+        "duration": 2712000,
+        "startTime": 3756000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2712000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "4556c689-200e-514c-8c7b-bd1586c194d1",
+        "type": "video",
+        "mediaId": "c23fe164-aeca-568b-ad96-d34f721439b7",
+        "name": "07 \u00b7 07_ch1_monster_rc [special]",
+        "duration": 2456000,
+        "startTime": 6468000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2456000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e9b9571a-0ef5-5433-9846-00aae56380b1",
+        "type": "video",
+        "mediaId": "d58569bd-0651-5698-91f2-e85396570d54",
+        "name": "08 \u00b7 08_ch1_complex [graphic] \u2014 \"It worked.\"",
+        "duration": 1200000,
+        "startTime": 8924000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "45e1b933-27a2-5763-8565-656dab291f2f",
+        "type": "video",
+        "mediaId": "8faae6fe-0536-57b7-8618-335e59ca75bd",
+        "name": "09 \u00b7 09_ch1_follower [graphic] \u2014 \"His clips ran the internet.\"",
+        "duration": 1200000,
+        "startTime": 10124000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "c4ec7951-74df-5db0-8bc6-ef4b8c918db5",
+        "type": "video",
+        "mediaId": "4fc2d5d1-286d-5812-b42b-fea57be98812",
+        "name": "10 \u00b7 10_ch1_timeline [graphic] \u2014 \"And Cuff-em made them fast.\"",
+        "duration": 1080000,
+        "startTime": 11324000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1080000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "533ccae9-af45-521f-a49b-1f8166eb644f",
+        "type": "video",
+        "mediaId": "f1ba3ec1-b436-5d3e-a5be-b466ce259093",
+        "name": "11 \u00b7 11_ch02_card [graphic] \u2014 \"Before the fame, there was a warning.\"",
+        "duration": 600000,
+        "startTime": 12404000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "f3f15961-b79c-5fc5-a02f-61568ed3d879",
+        "type": "video",
+        "mediaId": "f31b9559-b31a-5cfe-ab3b-07045bec89f1",
+        "name": "12 \u00b7 12_ch2_adapt_a [broll] \u2014 \"Then it wasn't.\"",
+        "duration": 492000,
+        "startTime": 13004000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 492000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "95542b32-f5bc-540a-80e5-b02e0815a292",
+        "type": "video",
+        "mediaId": "b38d4f70-f2b8-5dda-b8df-0be59b5ab432",
+        "name": "13 \u00b7 13_ch2_retelling [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1248000,
+        "startTime": 13496000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1248000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "aab627aa-b87a-5f13-821a-49982bfaa764",
+        "type": "video",
+        "mediaId": "cc99c9c5-d2b9-5a6c-ab18-ed3a021b604a",
+        "name": "14 \u00b7 14_ch2_dragging [graphic] \u2014 \"Look at Cheesur.\"",
+        "duration": 1080000,
+        "startTime": 14744000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1080000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "26567282-c4f2-5e52-a5ed-e7a9939f073f",
+        "type": "video",
+        "mediaId": "b63c878f-6aa9-5ce4-9f6f-9c2e7a752cf9",
+        "name": "15 \u00b7 15_ch2_adapt_b [broll] \u2014 \"The monster bit is funny until somebody's actually on t\u2026\"",
+        "duration": 2044000,
+        "startTime": 15824000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2044000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "f88148a0-e003-5a6b-98a6-a8f889a47914",
+        "type": "video",
+        "mediaId": "1eb0fd2f-a686-569a-84ea-fbf97cb58a0f",
+        "name": "16 \u00b7 16_ch03_card [graphic] \u2014 \"Kai Cenat is the biggest streamer alive.\"",
+        "duration": 600000,
+        "startTime": 17868000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "f7f80b6a-b699-5e65-91e6-355fdc103899",
+        "type": "video",
+        "mediaId": "991d77e7-591c-5ac7-8c62-d87d340273f3",
+        "name": "17 \u00b7 17_ch3_wheel_a [broll] \u2014 \"Calling his jokes PBS kids jokes.\"",
+        "duration": 1384000,
+        "startTime": 18468000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1384000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "7cb16cbf-b7d7-593e-8634-368f87486f1c",
+        "type": "video",
+        "mediaId": "61eb0780-5262-569b-b9f4-49e75fc148aa",
+        "name": "18 \u00b7 18_ch3_wheel_rc [receipt] \u00b7 Receipt (own audio)",
+        "duration": 2400000,
+        "startTime": 19852000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2400000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "877461c5-301e-5526-8e41-b310c58fc7ca",
+        "type": "video",
+        "mediaId": "0077de5c-0f8e-569a-94c2-243c6936c8a9",
+        "name": "19 \u00b7 19_ch3_wheel_gr [graphic] \u2014 \"Nearly twenty thousand dollars in gifted subs.\"",
+        "duration": 1340000,
+        "startTime": 22252000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1340000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "a32c6266-cae5-50df-8fa1-24902e4425d6",
+        "type": "video",
+        "mediaId": "cd434bd2-adfe-5820-a5c8-25d81c74f7ee",
+        "name": "20 \u00b7 20_ch3_arrival_rc [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1800000,
+        "startTime": 23592000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1800000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "ea84fceb-29cb-559d-aa7c-2930db574cb8",
+        "type": "video",
+        "mediaId": "0f72fbaa-844f-52d6-81b2-451bc1ef3048",
+        "name": "21 \u00b7 21_ch3_timeline [graphic] \u2014 \"Cuff-em says it was worse than that.\"",
+        "duration": 1080000,
+        "startTime": 25392000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1080000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "5b8b732a-abd1-547e-a659-f4941b17866f",
+        "type": "video",
+        "mediaId": "5c896a35-3a6e-5717-81bf-b6d64de46c7a",
+        "name": "22 \u00b7 22_ch3_treat_rc [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1800000,
+        "startTime": 26472000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1800000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "297b7c14-661c-556a-b1d0-e501cf741a70",
+        "type": "video",
+        "mediaId": "97a84506-a984-5775-8703-bf01bfc79928",
+        "name": "23 \u00b7 23_ch3_treat_br [broll] \u2014 \"He said the day changed his perspective.\"",
+        "duration": 3600000,
+        "startTime": 28272000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 3600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "bf6e71c1-2c30-5889-868d-35d65b9ea0d2",
+        "type": "video",
+        "mediaId": "6b51dd9e-17b3-583f-ad91-c3a83211747c",
+        "name": "24 \u00b7 24_ch3_arrival_br [broll] \u2014 \"In late September 2026, Reggie from the Clover Boys acc\u2026\"",
+        "duration": 2592000,
+        "startTime": 31872000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2592000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e1322b6a-ef92-52f2-96d1-b1fa2dda2d0b",
+        "type": "video",
+        "mediaId": "2bce3f41-1e07-582c-bbee-7f43569f3387",
+        "name": "25 \u00b7 25_ch3_wheel_b [broll] \u2014 \"He said streamers should be allowed to react.\"",
+        "duration": 1884000,
+        "startTime": 34464000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1884000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "de788a50-ac31-5de0-bf90-42114b059554",
+        "type": "video",
+        "mediaId": "edcc2d7e-570d-5324-873a-a2209211a01e",
+        "name": "26 \u00b7 26_ch04_card [graphic] \u2014 \"If Kai is the door Cuff-em couldn't get through, Neon i\u2026\"",
+        "duration": 600000,
+        "startTime": 36348000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e5a42336-035c-5854-9607-ea5b5b21cc27",
+        "type": "video",
+        "mediaId": "b227249d-8e40-520e-9f44-13a7d4aaf6c1",
+        "name": "27 \u00b7 27_ch4_callsplit [graphic] \u2014 \"They go back to 2020.\"",
+        "duration": 1492000,
+        "startTime": 36948000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1492000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "f6770066-4203-5a86-9ecd-bb443818f6f8",
+        "type": "video",
+        "mediaId": "c4667cd4-5f4d-5e40-a868-3056ebc07d0c",
+        "name": "28 \u00b7 28_ch4_hangup [receipt] \u00b7 Receipt (own audio)",
+        "duration": 2383922,
+        "startTime": 38440000,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2383922,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "cef59a77-e1ef-5f66-9177-34a96db54933",
+        "type": "video",
+        "mediaId": "cf05e56d-3408-5487-b9ac-8acf3c487e69",
+        "name": "29 \u00b7 29_ch4_drop [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1864000,
+        "startTime": 40823922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1864000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "5533b948-2af9-5eec-a538-77d23210f4b5",
+        "type": "video",
+        "mediaId": "2f8fa26a-8a94-5670-9d5c-e080c72658bc",
+        "name": "30 \u00b7 30_ch4_diss_br [broll] \u2014 \"Cuff-em says Neon got blackballed from Streamer Univers\u2026\"",
+        "duration": 1776000,
+        "startTime": 42687922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1776000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "ac4bd6a6-13da-5aa4-8bfe-3500b78a288d",
+        "type": "video",
+        "mediaId": "5e717a71-5cbe-51fa-abbe-71e774c31f46",
+        "name": "31 \u00b7 31_ch4_didnot [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1800000,
+        "startTime": 44463922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1800000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "5fa06516-6bd0-5d8d-a85c-fd9708eb19c0",
+        "type": "video",
+        "mediaId": "c9274007-8a5e-5b0f-b45a-b21aae1fdb0a",
+        "name": "32 \u00b7 32_ch4_streameru [graphic] \u2014 \"The breakup made it worse.\"",
+        "duration": 1080000,
+        "startTime": 46263922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1080000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "a668db6b-1660-54dc-8a1d-046178361d0f",
+        "type": "video",
+        "mediaId": "95bac18a-9189-5d89-acf9-e6b1fc8d7d59",
+        "name": "33 \u00b7 33_ch4_timeline [graphic] \u2014 \"Some of it is just Cuff-em talking.\"",
+        "duration": 1080000,
+        "startTime": 47343922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1080000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "bb01c46d-d330-5a4f-989b-6ecc56906a50",
+        "type": "video",
+        "mediaId": "202f724e-6dad-51ce-96d8-c6a3a0700ca0",
+        "name": "34 \u00b7 34_ch4_alabama [receipt] \u00b7 Receipt (own audio)",
+        "duration": 3000000,
+        "startTime": 48423922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 3000000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "d1887749-ba5d-50d2-a8d2-7836134faf07",
+        "type": "video",
+        "mediaId": "3103fd5c-4dd9-5abd-952b-d5abd3b7af1c",
+        "name": "35 \u00b7 35_ch4_dna_br [broll] \u2014 \"Alabama Barker is the one doing the warning.\"",
+        "duration": 2348000,
+        "startTime": 51423922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2348000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "a1a213ce-8e94-58e0-b4a2-6e07e7f7b8a9",
+        "type": "video",
+        "mediaId": "72d6ca18-6bd2-5322-99aa-3f6585dc6c33",
+        "name": "36 \u00b7 36_ch4_ala_br [broll] \u2014 \"Three here.\"",
+        "duration": 691922,
+        "startTime": 53771922,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 691922,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "1eeb0c77-def8-5d84-9c51-effd4ecf26b4",
+        "type": "video",
+        "mediaId": "a2688923-f260-5585-9fd0-c37ef516a103",
+        "name": "37 \u00b7 37_ch05_card [graphic] \u2014 \"Not every roast gets a chapter.\"",
+        "duration": 600000,
+        "startTime": 54463844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "0df5e5c8-9330-52a4-8d17-acaafc7f49ec",
+        "type": "video",
+        "mediaId": "5b19a46a-f8c0-5af2-8cae-ef46ff773452",
+        "name": "38 \u00b7 38_ch5_threebeat [graphic] \u2014 \"Because they show you the range.\"",
+        "duration": 1200000,
+        "startTime": 55063844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "5387978f-abb4-5d04-8419-17bf39659d49",
+        "type": "video",
+        "mediaId": "54054f90-91bd-5af5-ab32-f7b044b0189c",
+        "name": "39 \u00b7 39_ch5_dm_ext [special] \u2014 \"Sauce Gardner misses a tackle.\"",
+        "duration": 2776000,
+        "startTime": 56263844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2776000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "4dd6d3c2-b5a4-50fe-af92-8880babe1221",
+        "type": "video",
+        "mediaId": "6bbc36a9-9b1d-5bb9-8621-cc3211051a9a",
+        "name": "40 \u00b7 40_ch5_sketch_ext [special] \u2014 \"July 2024.\"",
+        "duration": 5716000,
+        "startTime": 59039844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 5716000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "63a4abf9-1a43-5c01-8781-2d53ca70f20b",
+        "type": "video",
+        "mediaId": "ddab141e-a735-541e-8d3d-222aae951568",
+        "name": "41 \u00b7 41_ch5_jresp_b1 [broll] \u2014 \"And then there's Jay-shock.\"",
+        "duration": 1296000,
+        "startTime": 64755844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1296000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "c43bd695-7249-5914-90cf-6c1d3031d47d",
+        "type": "video",
+        "mediaId": "f3910c56-c805-5863-a6c1-1dec773f33c5",
+        "name": "42 \u00b7 42_ch5_jfilter [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1200000,
+        "startTime": 66051844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "1ef5190e-81ca-5f97-815f-c112f43239d6",
+        "type": "video",
+        "mediaId": "b276db6d-7449-59f9-ac91-83745b54ec3b",
+        "name": "43 \u00b7 43_ch5_jresp_b2 [broll] \u2014 \"Jay-shock threatened to sue over his likeness.\"",
+        "duration": 360000,
+        "startTime": 67251844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 360000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "da30c8bf-c7bd-5af6-ac08-f74805506c01",
+        "type": "video",
+        "mediaId": "0712ee4d-6d84-5d1f-95e3-870cb591c00c",
+        "name": "44 \u00b7 44_ch5_jresponse [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1200000,
+        "startTime": 67611844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "30d5e55d-a0b4-53f5-ba4a-64764e1f0dcf",
+        "type": "video",
+        "mediaId": "07b6851f-0315-5b1a-92f1-85ff18a9284e",
+        "name": "45 \u00b7 45_ch5_jresp_b3 [broll] \u2014 \"Adin called Cuff-em a monster.\"",
+        "duration": 1544000,
+        "startTime": 68811844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1544000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "7a0f5303-8c20-5299-aee3-dbda1ddb59a8",
+        "type": "video",
+        "mediaId": "b59d95a0-c72f-5629-9473-0058a4a3c131",
+        "name": "46 \u00b7 46_ch06_card [graphic] \u2014 \"October 14, 2025.\"",
+        "duration": 600000,
+        "startTime": 70355844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "d2d92fdd-dab2-5422-a2b4-22dc2c3dc3b2",
+        "type": "video",
+        "mediaId": "e52f8ec4-2b3b-5f0f-929f-84fdf09d5a69",
+        "name": "47 \u00b7 47_ch6_gypsy_a [broll] \u2014 \"Gypsy Crusader.\"",
+        "duration": 960000,
+        "startTime": 70955844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 960000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "0cfa0ebe-e817-5fa9-a9e4-75017071a6e4",
+        "type": "video",
+        "mediaId": "9fb51d00-7f69-5a09-8b82-5eeb7cb6e27a",
+        "name": "48 \u00b7 48_ch6_gypsy_b [broll] \u2014 \"For once, Cuff-em is not the worst person in the call.\"",
+        "duration": 696000,
+        "startTime": 71915844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 696000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e7f49a65-5672-5b5d-a7f4-3511ce7804f4",
+        "type": "video",
+        "mediaId": "8cf7ede9-3105-5240-a8ab-26afa07a6bdc",
+        "name": "49 \u00b7 49_ch6_gypsy_rc [receipt] \u00b7 Receipt (own audio)",
+        "duration": 2400000,
+        "startTime": 72611844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2400000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "74ac26d6-dfe2-5be2-9583-8974a36fcb17",
+        "type": "video",
+        "mediaId": "8d11eb17-e2fa-5765-900c-ab66cf0ee986",
+        "name": "50 \u00b7 50_ch6_gypsy_c [broll] \u2014 \"Miller reposted the clip himself.\"",
+        "duration": 1748000,
+        "startTime": 75011844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1748000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "daa9769a-f0b7-5fad-91c8-d5a93f2361f5",
+        "type": "video",
+        "mediaId": "b32efdf6-73db-54ca-b386-67b51f9cda22",
+        "name": "51 \u00b7 51_ch6_fbi_rc [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1800000,
+        "startTime": 76759844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1800000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "2924ed7b-6f9f-5c0e-9deb-f9cd5e7404a6",
+        "type": "video",
+        "mediaId": "576b5b8b-4c0b-53bd-adea-48de7379f350",
+        "name": "52 \u00b7 52_ch6_fbi_a [broll] \u2014 \"He says they told him they'd been watching him for seve\u2026\"",
+        "duration": 1736000,
+        "startTime": 78559844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1736000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "5e3274b1-6766-5abb-ae9b-f1248cc5b789",
+        "type": "video",
+        "mediaId": "b548f420-3eaa-5282-bc6d-0df5c400f076",
+        "name": "53 \u00b7 53_ch6_fbi_b [broll] \u2014 \"He finally found someone worse than him.\"",
+        "duration": 2232000,
+        "startTime": 80295844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2232000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "8596ec64-9ca5-5b5b-a3a8-d184001aff8f",
+        "type": "video",
+        "mediaId": "6209523d-a92d-51e7-a4f1-e295d2781d86",
+        "name": "54 \u00b7 54_ch07_card [graphic] \u2014 \"October 21, 2025.\"",
+        "duration": 600000,
+        "startTime": 82527844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "03a78f0c-b140-5a2f-950a-03bc42dce715",
+        "type": "video",
+        "mediaId": "c3870b3b-f8be-5305-aeed-115b9b1f78fe",
+        "name": "55 \u00b7 55_ch07_timeline [graphic] \u2014 \"Cuff-em is backstage.\"",
+        "duration": 1224000,
+        "startTime": 83127844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1224000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "4c74abd8-f1a9-5889-980a-4f205f77109a",
+        "type": "video",
+        "mediaId": "07d4390f-e358-5da4-89f0-595b8a81e08e",
+        "name": "56 \u00b7 56_ch7_ari_rc [receipt] \u00b7 Receipt (own audio)",
+        "duration": 3600000,
+        "startTime": 84351844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 3600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "6346892d-9b11-5c61-8945-8f3ea74d1c5c",
+        "type": "video",
+        "mediaId": "2b6de386-53e9-576f-ae33-0f38fc336253",
+        "name": "57 \u00b7 57_ch7_ari_br [broll] \u2014 \"Ninety seconds.\"",
+        "duration": 1575961,
+        "startTime": 87951844,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1575961,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "61a31e04-d8fa-565f-8a37-d56f1a687880",
+        "type": "video",
+        "mediaId": "9f525714-59c7-5dbd-93bb-23d43c34c3c2",
+        "name": "58 \u00b7 58_ch7_ari_c1 [broll] \u2014 \"Nobody has ever shown what he actually said about her.\"",
+        "duration": 200000,
+        "startTime": 89527805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "42b425e6-aa43-56dc-b8ea-46a4ff0c2e55",
+        "type": "video",
+        "mediaId": "6de8b461-4bd9-50fc-9ed2-152a6a5545c7",
+        "name": "59 \u00b7 59_ch7_ari_c2 [broll] \u2014 \"Not in the clip.\"",
+        "duration": 600000,
+        "startTime": 89727805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "e703daaf-dff7-57e9-9022-51d0e4d43a51",
+        "type": "video",
+        "mediaId": "7ef3b0de-086f-5cda-8600-851e9ae2940b",
+        "name": "60 \u00b7 60_ch7_ari_zoom [special] \u2014 \"The rumors say one thing.\"",
+        "duration": 2352000,
+        "startTime": 90327805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2352000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "d7631747-2499-500a-baf4-040a03962f0a",
+        "type": "video",
+        "mediaId": "396bae70-3db5-5e7a-876c-7aa0d3f95352",
+        "name": "61 \u00b7 61_ch08_card [graphic] \u2014 \"There's a pattern underneath all of it.\"",
+        "duration": 600000,
+        "startTime": 92679805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "cdca2445-d1e8-5d2a-b3d1-2e9bbbcb4261",
+        "type": "video",
+        "mediaId": "703ae45c-607e-505d-b3d0-c6a9b4f7a82b",
+        "name": "62 \u00b7 62_ch08_hold [special] \u2014 \"Wardrobe broke out at Streamer University.\"",
+        "duration": 2928000,
+        "startTime": 93279805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2928000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "07cc441c-b181-5411-b9f5-36c63086f3d6",
+        "type": "video",
+        "mediaId": "36ed46d6-553b-5cdd-80d7-596f3ed9891b",
+        "name": "63 \u00b7 63_ch8_banks_a [broll] \u2014 \"Same thing here.\"",
+        "duration": 2144000,
+        "startTime": 96207805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2144000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "1ddc5268-3042-5bb8-9f74-689e6a30bfc2",
+        "type": "video",
+        "mediaId": "dbce9a5e-6205-5352-81f9-362cee5caacd",
+        "name": "64 \u00b7 64_ch8_banks_rc [receipt] \u00b7 Receipt (own audio)",
+        "duration": 1200000,
+        "startTime": 98351805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 1200000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "bcbd0e6c-882d-5959-a3d1-e8225a52705b",
+        "type": "video",
+        "mediaId": "4a703845-4cdb-5dbc-b43b-6a1836ca26c3",
+        "name": "65 \u00b7 65_ch8_banks_b [broll] \u2014 \"We couldn't verify the full call.\"",
+        "duration": 484000,
+        "startTime": 99551805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 484000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "d389988f-c688-52d0-9dfc-5598c9c3f654",
+        "type": "video",
+        "mediaId": "0ce9ee2a-bc32-55ee-819f-e155578b8f2c",
+        "name": "66 \u00b7 66_ch8_ban [graphic] \u2014 \"Kick suspended him in July 2025.\"",
+        "duration": 2056000,
+        "startTime": 100035805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 2056000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "16a8934f-3d7a-5f8d-a60f-74b35c1ba2c1",
+        "type": "video",
+        "mediaId": "42246463-560c-5c21-9093-94af24abf8c6",
+        "name": "67 \u00b7 67_ch09_card [graphic] \u2014 \"So what actually beat Cuff-em?\"",
+        "duration": 600000,
+        "startTime": 102091805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 600000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       },
+       {
+        "id": "34475df6-f705-5e25-b0e1-ed7993c0812b",
+        "type": "video",
+        "mediaId": "438e86fb-8862-5879-95de-0582db997784",
+        "name": "68 \u00b7 68_ch9_endcard [graphic] \u2014 \"Not really.\"",
+        "duration": 5836000,
+        "startTime": 102691805,
+        "trimStart": 0,
+        "trimEnd": 0,
+        "sourceDuration": 5836000,
+        "isSourceAudioEnabled": true,
+        "hidden": false,
+        "params": {
+         "transform.positionX": 0,
+         "transform.positionY": 0,
+         "transform.scaleX": 1,
+         "transform.scaleY": 1,
+         "transform.rotate": 0,
+         "opacity": 1,
+         "blendMode": "normal"
+        }
+       }
+      ],
+      "muted": false,
+      "hidden": false
+     },
+     "audio": [
+      {
+       "id": "e9e14976-b5b1-5325-a183-61272f731934",
+       "name": "VO",
+       "type": "audio",
+       "elements": [
+        {
+         "id": "6100f5b0-b6c5-5e6f-bda8-91d47087f7e5",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "91b30204-5de3-50b0-af69-5b4a317368ab",
+         "name": "VO vo_co_a \u2014 \"He roasted every streamer on the internet.\"",
+         "duration": 553200,
+         "startTime": 0,
+         "trimStart": 0,
+         "trimEnd": 107974608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "44e754f9-3821-5a5a-bd8b-22abd5a67e67",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "977acc64-4a99-5c7a-a2bf-0fb0330c6719",
+         "name": "VO vo_co_b \u2014 \"And the wildest part?\"",
+         "duration": 571200,
+         "startTime": 840000,
+         "trimStart": 0,
+         "trimEnd": 107956608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "5a01d1b6-210d-5413-a834-7a19b7fd7e84",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "79d02872-8056-519d-95d4-91c1bb2a7026",
+         "name": "VO vo_co_c \u2014 \"His name is Cuff-em.\"",
+         "duration": 428400,
+         "startTime": 2040000,
+         "trimStart": 0,
+         "trimEnd": 108099408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "ae3ffcb3-5215-57a8-82a1-9288e5d9ec93",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "67b5e7f7-4bd9-5637-b8cd-aa3997741e07",
+         "name": "VO vo_co_d \u2014 \"But there's one week where the jokes stopped being funn\u2026\"",
+         "duration": 386400,
+         "startTime": 2756000,
+         "trimStart": 0,
+         "trimEnd": 108141408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "d687e7c7-1dad-5bbc-a3ae-5b7c987bd2e9",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "728788bb-e5da-5a86-90fd-082adad97188",
+         "name": "VO vo_ch1_a \u2014 \"Cuff-em started on Twitch in 2019.\"",
+         "duration": 3296400,
+         "startTime": 3156000,
+         "trimStart": 0,
+         "trimEnd": 105231408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "25170af5-8ddc-5bee-90f7-917ba08049ba",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "cb5ced5d-5d58-53c8-add9-ed984a00bf10",
+         "name": "VO vo_ch1_b \u2014 \"It worked.\"",
+         "duration": 3226800,
+         "startTime": 8924000,
+         "trimStart": 0,
+         "trimEnd": 105301008,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "b9bd2dd6-71f1-58a6-85c3-5e59ebbbb793",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "34106a52-67af-5aa5-b0b6-ef5da93db5ba",
+         "name": "VO vo_ch2_a \u2014 \"Before the fame, there was a warning.\"",
+         "duration": 1076400,
+         "startTime": 12404000,
+         "trimStart": 0,
+         "trimEnd": 107451408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "17dafe25-7c3c-5afa-b3eb-115c827a1451",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "41400f56-76fd-5117-bca7-7966e504293d",
+         "name": "VO vo_ch2_b \u2014 \"Look at Cheesur.\"",
+         "duration": 876000,
+         "startTime": 14744000,
+         "trimStart": 0,
+         "trimEnd": 107651808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "908fea0d-2593-5ade-bf2d-e5b879ee1121",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "5acedfea-fa75-5a52-9107-f1bb5bba4844",
+         "name": "VO vo_ch2_c \u2014 \"That's the first crack in the story.\"",
+         "duration": 2238000,
+         "startTime": 15620000,
+         "trimStart": 0,
+         "trimEnd": 106289808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "20784cd6-a027-5ed0-bb2a-179b70300b9a",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "f22855f8-573d-5dbe-897f-f8a0823b3a91",
+         "name": "VO vo_ch3_a \u2014 \"Kai Cenat is the biggest streamer alive.\"",
+         "duration": 1970400,
+         "startTime": 17868000,
+         "trimStart": 0,
+         "trimEnd": 106557408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "46b572b0-f978-5c3e-bd60-8f4335ee54a7",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "3b36c141-eed6-5998-84a8-2208db0601c6",
+         "name": "VO vo_ch3_b \u2014 \"Nearly twenty thousand dollars in gifted subs.\"",
+         "duration": 1324800,
+         "startTime": 22252000,
+         "trimStart": 0,
+         "trimEnd": 107203008,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "913f6407-1c25-59ee-8576-997c52e07667",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "d0bfc011-c9b7-5a9d-bde9-485e9e2d6ed7",
+         "name": "VO vo_ch3_c \u2014 \"Cuff-em says it was worse than that.\"",
+         "duration": 1040400,
+         "startTime": 25392000,
+         "trimStart": 0,
+         "trimEnd": 107487408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "d33b3606-9830-5295-a6e9-a4009a1c155c",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "49cde779-e91f-514b-9a54-1745fe513f85",
+         "name": "VO vo_ch3_d \u2014 \"He said the day changed his perspective.\"",
+         "duration": 8062800,
+         "startTime": 28272000,
+         "trimStart": 0,
+         "trimEnd": 100465008,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "8fe0cf0d-1106-5cba-a0e8-f2b9e1315680",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "41ee17b8-853d-5913-a9f4-853e4bb92e01",
+         "name": "VO vo_ch4_a \u2014 \"If Kai is the door Cuff-em couldn't get through, Neon i\u2026\"",
+         "duration": 2078400,
+         "startTime": 36348000,
+         "trimStart": 0,
+         "trimEnd": 106449408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "996b8935-8d46-5683-837a-5f0690b51df0",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "6f89ad6d-7291-5bc1-9806-1e710b0ca096",
+         "name": "VO vo_ch4_b \u2014 \"Cuff-em says Neon got blackballed from Streamer Univers\u2026\"",
+         "duration": 1752000,
+         "startTime": 42687922,
+         "trimStart": 0,
+         "trimEnd": 106775808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "a9ab4c7b-a0ca-5b4c-8b82-2e700679dcfb",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "7a8a6f03-2800-5c13-b6ca-1cc28348f1a6",
+         "name": "VO vo_ch4_c \u2014 \"The breakup made it worse.\"",
+         "duration": 2047200,
+         "startTime": 46263922,
+         "trimStart": 0,
+         "trimEnd": 106480608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "3b4d4287-dd67-5875-ae0f-220b17553aee",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "192c9c27-c52c-53d9-8916-ef86feaa4c3e",
+         "name": "VO vo_ch4_d \u2014 \"Alabama Barker is the one doing the warning.\"",
+         "duration": 3031200,
+         "startTime": 51423922,
+         "trimStart": 0,
+         "trimEnd": 105496608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "02cbec35-6014-5bad-97d9-bf9be5f9b863",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "352c2d09-81cc-5b2f-9b47-9e3fdf57c46c",
+         "name": "VO vo_ch5_a \u2014 \"Not every roast gets a chapter.\"",
+         "duration": 1184400,
+         "startTime": 54463844,
+         "trimStart": 0,
+         "trimEnd": 107343408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "e876ebbd-d226-5a40-ab56-800a31e5c7c7",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "ecb3ca8f-2eaf-579e-babe-da5dd858fded",
+         "name": "VO vo_ch5_b \u2014 \"November 2024.\"",
+         "duration": 3378000,
+         "startTime": 55648244,
+         "trimStart": 0,
+         "trimEnd": 105149808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "effd0f48-fd35-53ed-ac8c-4f67c02521f7",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "93003bb4-7433-5c42-a4a4-2fe4f1d70d35",
+         "name": "VO vo_ch5_c \u2014 \"July 2024.\"",
+         "duration": 5702400,
+         "startTime": 59039844,
+         "trimStart": 0,
+         "trimEnd": 102825408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "fd774c25-4ecc-51c1-aa0f-4f5569cf8726",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "cd5ddc85-304c-5cce-8447-a5555cc35442",
+         "name": "VO vo_ch5_d1 \u2014 \"And then there's Jay-shock.\"",
+         "duration": 1281600,
+         "startTime": 64755844,
+         "trimStart": 0,
+         "trimEnd": 107246208,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "5cb78c55-a1fd-594e-805e-960978b59b51",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "c611de78-9af7-5f3b-86d9-b1279a4ed0c9",
+         "name": "VO vo_ch5_d2 \u2014 \"Jay-shock threatened to sue over his likeness.\"",
+         "duration": 349200,
+         "startTime": 67251844,
+         "trimStart": 0,
+         "trimEnd": 108178608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "3bfb7896-012c-5294-bfdd-dbdaaa1b6a4a",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "6be5d07f-65d6-571f-90f5-9130e2187dd0",
+         "name": "VO vo_ch5_d3 \u2014 \"Adin called Cuff-em a monster.\"",
+         "duration": 1530000,
+         "startTime": 68811844,
+         "trimStart": 0,
+         "trimEnd": 106997808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "3a96d9d4-560d-5488-b4ff-742df3cd337e",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "e6c68996-31b3-5c49-b7cf-c1bfcc54e790",
+         "name": "VO vo_ch6_a \u2014 \"October 14, 2025.\"",
+         "duration": 2241600,
+         "startTime": 70355844,
+         "trimStart": 0,
+         "trimEnd": 106286208,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "75e13c14-9c82-5bb9-a5cd-e02d5740bebf",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "a681dc00-ee63-53f2-a81b-dc3deb94220d",
+         "name": "VO vo_ch6_b1 \u2014 \"Miller reposted the clip himself.\"",
+         "duration": 1738800,
+         "startTime": 75011844,
+         "trimStart": 0,
+         "trimEnd": 106789008,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "ca800ee0-0467-5806-b32d-fdd4786ac5f6",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "9e4fb7b9-89f9-5265-831d-89db5f0c5c71",
+         "name": "VO vo_ch6_b2 \u2014 \"He says they told him they'd been watching him for seve\u2026\"",
+         "duration": 1719600,
+         "startTime": 78559844,
+         "trimStart": 0,
+         "trimEnd": 106808208,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "2b26aab1-eb2f-53a4-b3e2-5a9524f299a6",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "76eb9fb0-b96f-5009-81f9-42bd76bd8a4f",
+         "name": "VO vo_ch6_c \u2014 \"He finally found someone worse than him.\"",
+         "duration": 2220000,
+         "startTime": 80295844,
+         "trimStart": 0,
+         "trimEnd": 106307808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "b32169e3-b7bd-52a4-8229-b0fc82c37423",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "c1939e36-e773-504d-b4f4-f9fb809fc96a",
+         "name": "VO vo_ch7_a \u2014 \"October 21, 2025.\"",
+         "duration": 1808400,
+         "startTime": 82527844,
+         "trimStart": 0,
+         "trimEnd": 106719408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "a794d0bd-c4bb-561a-ab37-e4eefaa2943e",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "b8e86e8e-c495-5546-9e36-6c931c2458eb",
+         "name": "VO vo_ch7_b \u2014 \"Ninety seconds.\"",
+         "duration": 1561200,
+         "startTime": 87951844,
+         "trimStart": 0,
+         "trimEnd": 106966608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "9ef64738-aae4-5149-af8f-ffaa6f6212fe",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "7315b908-c77e-55d4-8a82-7152282024e0",
+         "name": "VO vo_ch7_c \u2014 \"Nobody has ever shown what he actually said about her.\"",
+         "duration": 3144000,
+         "startTime": 89527805,
+         "trimStart": 0,
+         "trimEnd": 105383808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "4cebf22b-482b-52b3-90d6-800f9e11771d",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "9c57ee15-969c-5f9d-87f4-280f455f1219",
+         "name": "VO vo_ch8_a \u2014 \"There's a pattern underneath all of it.\"",
+         "duration": 3517200,
+         "startTime": 92679805,
+         "trimStart": 0,
+         "trimEnd": 105010608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "aaf132f9-cadc-5f3c-b026-da97a99475dd",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "fb2caac1-f7b6-5d65-a8f2-edea1daa0048",
+         "name": "VO vo_ch8_b1 \u2014 \"Same thing here.\"",
+         "duration": 2128800,
+         "startTime": 96207805,
+         "trimStart": 0,
+         "trimEnd": 106399008,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "ba26f8a7-e8df-5084-adfc-c497f0980b16",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "cb12d17f-96e2-579d-8910-9d09a266eb09",
+         "name": "VO vo_ch8_b2 \u2014 \"We couldn't verify the full call.\"",
+         "duration": 471600,
+         "startTime": 99551805,
+         "trimStart": 0,
+         "trimEnd": 108056208,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "a7e30350-12bc-5ce4-a3c6-c2f69ea05132",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "ac2fd589-7978-558f-808e-a30187b8e9c2",
+         "name": "VO vo_ch8_c \u2014 \"Kick suspended him in July 2025.\"",
+         "duration": 2042400,
+         "startTime": 100035805,
+         "trimStart": 0,
+         "trimEnd": 106485408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "c3a1892b-6863-5a11-8458-685e50d28cfc",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "cad5b67a-5c18-540c-a239-c7bbad599230",
+         "name": "VO vo_ch9 \u2014 \"So what actually beat Cuff-em?\"",
+         "duration": 6182400,
+         "startTime": 102331805,
+         "trimStart": 0,
+         "trimEnd": 102345408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        }
+       ],
+       "muted": false
+      },
+      {
+       "id": "778b04d5-d77b-53de-86a6-0a9533524ba2",
+       "name": "Receipts",
+       "type": "audio",
+       "elements": [
+        {
+         "id": "5ef4c589-3720-5c54-a14f-496da542ccac",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "decfa0e1-e682-5caa-8ab2-cd8f5225e74e",
+         "name": "Receipt audio \u2014 flash (7.00s, own audio)",
+         "duration": 840000,
+         "startTime": 0,
+         "trimStart": 0,
+         "trimEnd": 107687808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "f3099dd1-172e-5a3f-b263-4e7811ae3925",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "f0b508e6-b067-5e44-82c8-043b7b37691f",
+         "name": "Receipt audio \u2014 monster (20.50s, own audio)",
+         "duration": 2460000,
+         "startTime": 6468000,
+         "trimStart": 0,
+         "trimEnd": 106067808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "871c357f-028c-5bef-9a50-6c037bb77c48",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "7904fd5b-4de3-5058-826c-189a389ac56d",
+         "name": "Receipt audio \u2014 retelling (10.41s, own audio)",
+         "duration": 1249200,
+         "startTime": 13496000,
+         "trimStart": 0,
+         "trimEnd": 107278608,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "fd80925e-5220-580c-b97f-ba91160779f7",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "b060efba-1029-5f07-8686-ed62ce506df1",
+         "name": "Receipt audio \u2014 wheel (20.00s, own audio)",
+         "duration": 2400000,
+         "startTime": 19852000,
+         "trimStart": 0,
+         "trimEnd": 106127808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "52ded277-acd3-568e-a57f-30f3e55b0aae",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "f7292c33-31e7-507e-894e-b2aeeb044015",
+         "name": "Receipt audio \u2014 arrival (15.00s, own audio)",
+         "duration": 1800000,
+         "startTime": 23592000,
+         "trimStart": 0,
+         "trimEnd": 106727808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "ea80bdf6-7b24-5464-a1ca-84da95ade42e",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "aeb5f940-1f11-5d75-a2aa-f3adccbcb001",
+         "name": "Receipt audio \u2014 treatment (15.00s, own audio)",
+         "duration": 1800000,
+         "startTime": 26472000,
+         "trimStart": 0,
+         "trimEnd": 106727808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "4d579dc0-c1a0-5877-b2aa-89fb55666e80",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "ac5478cd-b19d-5507-93c4-e965dd9936ad",
+         "name": "Receipt audio \u2014 hangup (19.87s, own audio)",
+         "duration": 2384400,
+         "startTime": 38440000,
+         "trimStart": 0,
+         "trimEnd": 106143408,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "e4603f85-293e-5f71-8fe4-5f04dc39fc43",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "0cd2120a-4ff3-516f-9042-35ed83cc8410",
+         "name": "Receipt audio \u2014 drop (15.54s, own audio)",
+         "duration": 1864800,
+         "startTime": 40823922,
+         "trimStart": 0,
+         "trimEnd": 106663008,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "e0977c1f-745b-5f22-b6a5-86a9dc8afdf0",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "59c102be-2d67-5ac7-a2ee-807078f04815",
+         "name": "Receipt audio \u2014 didnot (15.00s, own audio)",
+         "duration": 1800000,
+         "startTime": 44463922,
+         "trimStart": 0,
+         "trimEnd": 106727808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "11836d50-0696-59f1-b6f9-9277f83901b3",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "217bd028-08ba-53b7-abac-56d8ce540372",
+         "name": "Receipt audio \u2014 alabama (25.00s, own audio)",
+         "duration": 3000000,
+         "startTime": 48423922,
+         "trimStart": 0,
+         "trimEnd": 105527808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "e81f3ed5-a65c-5a6f-9fe0-d1091b60e3de",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "56a593d7-8d9c-5f15-8e56-f0a9757b1dce",
+         "name": "Receipt audio \u2014 jfilter (10.00s, own audio)",
+         "duration": 1200000,
+         "startTime": 66051844,
+         "trimStart": 0,
+         "trimEnd": 107327808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "e2186df2-65d9-5677-ba92-89a3f9e6c49d",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "348615e7-8c3d-5a76-a67b-3450b46bd698",
+         "name": "Receipt audio \u2014 jresponse (10.00s, own audio)",
+         "duration": 1200000,
+         "startTime": 67611844,
+         "trimStart": 0,
+         "trimEnd": 107327808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "4558b6a9-67dd-57a4-b786-23eb62ef0a14",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "33d90f56-4be0-590a-8be0-ba053fb57bbd",
+         "name": "Receipt audio \u2014 gypsy (20.00s, own audio)",
+         "duration": 2400000,
+         "startTime": 72611844,
+         "trimStart": 0,
+         "trimEnd": 106127808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "f038b947-4846-5b06-80ac-1ffae96559f3",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "8dcde15e-43dc-5c5c-82cf-6d2e3e43f437",
+         "name": "Receipt audio \u2014 fbi (15.00s, own audio)",
+         "duration": 1800000,
+         "startTime": 76759844,
+         "trimStart": 0,
+         "trimEnd": 106727808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "128c3151-bffd-5c5b-96d9-3b5d4b2b1f59",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "cf93e1b7-1e6f-5e71-9a58-d0bc339c3f83",
+         "name": "Receipt audio \u2014 ari (30.00s, own audio)",
+         "duration": 3600000,
+         "startTime": 84351844,
+         "trimStart": 0,
+         "trimEnd": 104927808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        },
+        {
+         "id": "23713d91-c840-5f47-856a-38e0f69eb422",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "53a53abc-e310-5034-854c-166137080c32",
+         "name": "Receipt audio \u2014 banks (10.00s, own audio)",
+         "duration": 1200000,
+         "startTime": 98351805,
+         "trimStart": 0,
+         "trimEnd": 107327808,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        }
+       ],
+       "muted": false
+      },
+      {
+       "id": "352f3f61-32d8-57d2-9e5d-b4e47549f8fd",
+       "name": "Music",
+       "type": "audio",
+       "elements": [
+        {
+         "id": "56047173-a270-5c64-9673-d3b9d3cd6e5f",
+         "type": "audio",
+         "sourceType": "upload",
+         "mediaId": "c12893fb-0250-5d4e-8714-596b5d66a4fe",
+         "name": "Music bed \u2014 full master length (muted under receipts in mix)",
+         "duration": 108527805,
+         "startTime": 0,
+         "trimStart": 0,
+         "trimEnd": 3,
+         "sourceDuration": 108527808,
+         "params": {
+          "volume": 0,
+          "muted": false
+         }
+        }
+       ],
+       "muted": false
+      }
+     ]
+    },
+    "bookmarks": [],
+    "createdAt": "2026-12-08T06:50:59.931290Z",
+    "updatedAt": "2026-12-08T06:50:59.931290Z"
+   }
+  ],
+  "currentSceneId": "50f2bc23-5ef3-5c2d-a944-76fb10b103f0",
+  "settings": {
+   "fps": {
+    "numerator": 30,
+    "denominator": 1
+   },
+   "canvasSize": {
+    "width": 1920,
+    "height": 1080
+   },
+   "canvasSizeMode": "preset",
+   "lastCustomCanvasSize": null,
+   "originalCanvasSize": null,
+   "background": {
+    "type": "color",
+    "color": "#000000"
+   }
+  },
+  "version": 31
+ },
+ "media": [
+  {
+   "mediaId": "0077de5c-0f8e-569a-94c2-243c6936c8a9",
+   "fileName": "seg_19_ch3_wheel_gr.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_19_ch3_wheel_gr.mp4",
+   "durationSec": 11.167,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4119605
+  },
+  {
+   "mediaId": "0712ee4d-6d84-5d1f-95e3-870cb591c00c",
+   "fileName": "seg_44_ch5_jresponse.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_44_ch5_jresponse.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4089993
+  },
+  {
+   "mediaId": "07b6851f-0315-5b1a-92f1-85ff18a9284e",
+   "fileName": "seg_45_ch5_jresp_b3.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_45_ch5_jresp_b3.mp4",
+   "durationSec": 12.867,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2179044
+  },
+  {
+   "mediaId": "07d4390f-e358-5da4-89f0-595b8a81e08e",
+   "fileName": "seg_56_ch7_ari_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_56_ch7_ari_rc.mp4",
+   "durationSec": 30.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 22891183
+  },
+  {
+   "mediaId": "0cd2120a-4ff3-516f-9042-35ed83cc8410",
+   "fileName": "r_drop.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_drop.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "0ce9ee2a-bc32-55ee-819f-e155578b8f2c",
+   "fileName": "seg_66_ch8_ban.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_66_ch8_ban.mp4",
+   "durationSec": 17.133,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2881067
+  },
+  {
+   "mediaId": "0e9dc762-b6ee-5317-a429-5564c4988e0b",
+   "fileName": "seg_01_co_flash.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_01_co_flash.mp4",
+   "durationSec": 7.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 5263653
+  },
+  {
+   "mediaId": "0f72fbaa-844f-52d6-81b2-451bc1ef3048",
+   "fileName": "seg_21_ch3_timeline.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_21_ch3_timeline.mp4",
+   "durationSec": 9.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1928608
+  },
+  {
+   "mediaId": "192c9c27-c52c-53d9-8916-ef86feaa4c3e",
+   "fileName": "vo_ch4_d.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch4_d.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "1eb0fd2f-a686-569a-84ea-fbf97cb58a0f",
+   "fileName": "seg_16_ch03_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_16_ch03_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 807478
+  },
+  {
+   "mediaId": "202f724e-6dad-51ce-96d8-c6a3a0700ca0",
+   "fileName": "seg_34_ch4_alabama.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_34_ch4_alabama.mp4",
+   "durationSec": 25.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 13396138
+  },
+  {
+   "mediaId": "217bd028-08ba-53b7-abac-56d8ce540372",
+   "fileName": "r_alabama.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_alabama.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "243401e1-5d93-531d-a43a-d82580389220",
+   "fileName": "seg_04_co_black.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_04_co_black.mp4",
+   "durationSec": 3.333,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 14069
+  },
+  {
+   "mediaId": "2b6de386-53e9-576f-ae33-0f38fc336253",
+   "fileName": "seg_57_ch7_ari_br.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_57_ch7_ari_br.mp4",
+   "durationSec": 13.133,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 9167730
+  },
+  {
+   "mediaId": "2bce3f41-1e07-582c-bbee-7f43569f3387",
+   "fileName": "seg_25_ch3_wheel_b.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_25_ch3_wheel_b.mp4",
+   "durationSec": 15.7,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 8260958
+  },
+  {
+   "mediaId": "2f8fa26a-8a94-5670-9d5c-e080c72658bc",
+   "fileName": "seg_30_ch4_diss_br.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_30_ch4_diss_br.mp4",
+   "durationSec": 14.8,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 6901845
+  },
+  {
+   "mediaId": "3103fd5c-4dd9-5abd-952b-d5abd3b7af1c",
+   "fileName": "seg_35_ch4_dna_br.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_35_ch4_dna_br.mp4",
+   "durationSec": 19.567,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 8900784
+  },
+  {
+   "mediaId": "33d90f56-4be0-590a-8be0-ba053fb57bbd",
+   "fileName": "r_gypsy.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_gypsy.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "34106a52-67af-5aa5-b0b6-ef5da93db5ba",
+   "fileName": "vo_ch2_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch2_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "348615e7-8c3d-5a76-a67b-3450b46bd698",
+   "fileName": "r_jresponse.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_jresponse.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "352c2d09-81cc-5b2f-9b47-9e3fdf57c46c",
+   "fileName": "vo_ch5_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch5_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "36ed46d6-553b-5cdd-80d7-596f3ed9891b",
+   "fileName": "seg_63_ch8_banks_a.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_63_ch8_banks_a.mp4",
+   "durationSec": 17.867,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 5373397
+  },
+  {
+   "mediaId": "396bae70-3db5-5e7a-876c-7aa0d3f95352",
+   "fileName": "seg_61_ch08_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_61_ch08_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 780605
+  },
+  {
+   "mediaId": "3b36c141-eed6-5998-84a8-2208db0601c6",
+   "fileName": "vo_ch3_b.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch3_b.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "41400f56-76fd-5117-bca7-7966e504293d",
+   "fileName": "vo_ch2_b.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch2_b.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "41ee17b8-853d-5913-a9f4-853e4bb92e01",
+   "fileName": "vo_ch4_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch4_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "42246463-560c-5c21-9093-94af24abf8c6",
+   "fileName": "seg_67_ch09_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_67_ch09_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 799189
+  },
+  {
+   "mediaId": "438e86fb-8862-5879-95de-0582db997784",
+   "fileName": "seg_68_ch9_endcard.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_68_ch9_endcard.mp4",
+   "durationSec": 48.633,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4743588
+  },
+  {
+   "mediaId": "49cde779-e91f-514b-9a54-1745fe513f85",
+   "fileName": "vo_ch3_d.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch3_d.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "4a703845-4cdb-5dbc-b43b-6a1836ca26c3",
+   "fileName": "seg_65_ch8_banks_b.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_65_ch8_banks_b.mp4",
+   "durationSec": 4.033,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 960184
+  },
+  {
+   "mediaId": "4fc2d5d1-286d-5812-b42b-fea57be98812",
+   "fileName": "seg_10_ch1_timeline.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_10_ch1_timeline.mp4",
+   "durationSec": 9.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1859654
+  },
+  {
+   "mediaId": "50f31c85-1531-5e16-9de3-53c7545cee38",
+   "fileName": "seg_05_ch01_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_05_ch01_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 807283
+  },
+  {
+   "mediaId": "53a53abc-e310-5034-854c-166137080c32",
+   "fileName": "r_banks.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_banks.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "54054f90-91bd-5af5-ab32-f7b044b0189c",
+   "fileName": "seg_39_ch5_dm_ext.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_39_ch5_dm_ext.mp4",
+   "durationSec": 23.133,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 3348158
+  },
+  {
+   "mediaId": "56a593d7-8d9c-5f15-8e56-f0a9757b1dce",
+   "fileName": "r_jfilter.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_jfilter.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "576b5b8b-4c0b-53bd-adea-48de7379f350",
+   "fileName": "seg_52_ch6_fbi_a.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_52_ch6_fbi_a.mp4",
+   "durationSec": 14.467,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 11717594
+  },
+  {
+   "mediaId": "59c102be-2d67-5ac7-a2ee-807078f04815",
+   "fileName": "r_didnot.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_didnot.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "5acedfea-fa75-5a52-9107-f1bb5bba4844",
+   "fileName": "vo_ch2_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch2_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "5b19a46a-f8c0-5af2-8cae-ef46ff773452",
+   "fileName": "seg_38_ch5_threebeat.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_38_ch5_threebeat.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2269915
+  },
+  {
+   "mediaId": "5c896a35-3a6e-5717-81bf-b6d64de46c7a",
+   "fileName": "seg_22_ch3_treat_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_22_ch3_treat_rc.mp4",
+   "durationSec": 15.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 7705286
+  },
+  {
+   "mediaId": "5e717a71-5cbe-51fa-abbe-71e774c31f46",
+   "fileName": "seg_31_ch4_didnot.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_31_ch4_didnot.mp4",
+   "durationSec": 15.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 8733008
+  },
+  {
+   "mediaId": "61eb0780-5262-569b-b9f4-49e75fc148aa",
+   "fileName": "seg_18_ch3_wheel_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_18_ch3_wheel_rc.mp4",
+   "durationSec": 20.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 10254730
+  },
+  {
+   "mediaId": "6209523d-a92d-51e7-a4f1-e295d2781d86",
+   "fileName": "seg_54_ch07_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_54_ch07_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 810093
+  },
+  {
+   "mediaId": "67b5e7f7-4bd9-5637-b8cd-aa3997741e07",
+   "fileName": "vo_co_d.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_co_d.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "6b51dd9e-17b3-583f-ad91-c3a83211747c",
+   "fileName": "seg_24_ch3_arrival_br.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_24_ch3_arrival_br.mp4",
+   "durationSec": 21.6,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 19417373
+  },
+  {
+   "mediaId": "6bbc36a9-9b1d-5bb9-8621-cc3211051a9a",
+   "fileName": "seg_40_ch5_sketch_ext.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_40_ch5_sketch_ext.mp4",
+   "durationSec": 47.633,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2837941
+  },
+  {
+   "mediaId": "6be5d07f-65d6-571f-90f5-9130e2187dd0",
+   "fileName": "vo_ch5_d3.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch5_d3.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "6de8b461-4bd9-50fc-9ed2-152a6a5545c7",
+   "fileName": "seg_59_ch7_ari_c2.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_59_ch7_ari_c2.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 3805648
+  },
+  {
+   "mediaId": "6f89ad6d-7291-5bc1-9806-1e710b0ca096",
+   "fileName": "vo_ch4_b.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch4_b.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "703ae45c-607e-505d-b3d0-c6a9b4f7a82b",
+   "fileName": "seg_62_ch08_hold.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_62_ch08_hold.mp4",
+   "durationSec": 24.4,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2748326
+  },
+  {
+   "mediaId": "728788bb-e5da-5a86-90fd-082adad97188",
+   "fileName": "vo_ch1_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch1_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "72d6ca18-6bd2-5322-99aa-3f6585dc6c33",
+   "fileName": "seg_36_ch4_ala_br.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_36_ch4_ala_br.mp4",
+   "durationSec": 5.766,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2807107
+  },
+  {
+   "mediaId": "7315b908-c77e-55d4-8a82-7152282024e0",
+   "fileName": "vo_ch7_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch7_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "76eb9fb0-b96f-5009-81f9-42bd76bd8a4f",
+   "fileName": "vo_ch6_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch6_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "7904fd5b-4de3-5058-826c-189a389ac56d",
+   "fileName": "r_retelling.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_retelling.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "79d02872-8056-519d-95d4-91c1bb2a7026",
+   "fileName": "vo_co_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_co_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "7a8a6f03-2800-5c13-b6ca-1cc28348f1a6",
+   "fileName": "vo_ch4_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch4_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "7ef3b0de-086f-5cda-8600-851e9ae2940b",
+   "fileName": "seg_60_ch7_ari_zoom.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_60_ch7_ari_zoom.mp4",
+   "durationSec": 19.6,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4881462
+  },
+  {
+   "mediaId": "8cf7ede9-3105-5240-a8ab-26afa07a6bdc",
+   "fileName": "seg_49_ch6_gypsy_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_49_ch6_gypsy_rc.mp4",
+   "durationSec": 20.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 7577447
+  },
+  {
+   "mediaId": "8d11eb17-e2fa-5765-900c-ab66cf0ee986",
+   "fileName": "seg_50_ch6_gypsy_c.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_50_ch6_gypsy_c.mp4",
+   "durationSec": 14.567,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 7324586
+  },
+  {
+   "mediaId": "8dcde15e-43dc-5c5c-82cf-6d2e3e43f437",
+   "fileName": "r_fbi.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_fbi.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "8faae6fe-0536-57b7-8618-335e59ca75bd",
+   "fileName": "seg_09_ch1_follower.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_09_ch1_follower.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2070643
+  },
+  {
+   "mediaId": "91b30204-5de3-50b0-af69-5b4a317368ab",
+   "fileName": "vo_co_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_co_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "93003bb4-7433-5c42-a4a4-2fe4f1d70d35",
+   "fileName": "vo_ch5_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch5_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "95bac18a-9189-5d89-acf9-e6b1fc8d7d59",
+   "fileName": "seg_33_ch4_timeline.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_33_ch4_timeline.mp4",
+   "durationSec": 9.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2016786
+  },
+  {
+   "mediaId": "977acc64-4a99-5c7a-a2bf-0fb0330c6719",
+   "fileName": "vo_co_b.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_co_b.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "97a84506-a984-5775-8703-bf01bfc79928",
+   "fileName": "seg_23_ch3_treat_br.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_23_ch3_treat_br.mp4",
+   "durationSec": 30.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 18191386
+  },
+  {
+   "mediaId": "991d77e7-591c-5ac7-8c62-d87d340273f3",
+   "fileName": "seg_17_ch3_wheel_a.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_17_ch3_wheel_a.mp4",
+   "durationSec": 11.533,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 6988846
+  },
+  {
+   "mediaId": "9c57ee15-969c-5f9d-87f4-280f455f1219",
+   "fileName": "vo_ch8_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch8_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "9e4fb7b9-89f9-5265-831d-89db5f0c5c71",
+   "fileName": "vo_ch6_b2.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch6_b2.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "9f525714-59c7-5dbd-93bb-23d43c34c3c2",
+   "fileName": "seg_58_ch7_ari_c1.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_58_ch7_ari_c1.mp4",
+   "durationSec": 1.667,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1120280
+  },
+  {
+   "mediaId": "9fb51d00-7f69-5a09-8b82-5eeb7cb6e27a",
+   "fileName": "seg_48_ch6_gypsy_b.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_48_ch6_gypsy_b.mp4",
+   "durationSec": 5.8,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2854935
+  },
+  {
+   "mediaId": "a2688923-f260-5585-9fd0-c37ef516a103",
+   "fileName": "seg_37_ch05_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_37_ch05_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 817361
+  },
+  {
+   "mediaId": "a681dc00-ee63-53f2-a81b-dc3deb94220d",
+   "fileName": "vo_ch6_b1.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch6_b1.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "ac2fd589-7978-558f-808e-a30187b8e9c2",
+   "fileName": "vo_ch8_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch8_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "ac5478cd-b19d-5507-93c4-e965dd9936ad",
+   "fileName": "r_hangup.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_hangup.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "aeb5f940-1f11-5d75-a2aa-f3adccbcb001",
+   "fileName": "r_treatment.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_treatment.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "b060efba-1029-5f07-8686-ed62ce506df1",
+   "fileName": "r_wheel.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_wheel.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "b227249d-8e40-520e-9f44-13a7d4aaf6c1",
+   "fileName": "seg_27_ch4_callsplit.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_27_ch4_callsplit.mp4",
+   "durationSec": 12.433,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2132615
+  },
+  {
+   "mediaId": "b276db6d-7449-59f9-ac91-83745b54ec3b",
+   "fileName": "seg_43_ch5_jresp_b2.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_43_ch5_jresp_b2.mp4",
+   "durationSec": 3.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1989152
+  },
+  {
+   "mediaId": "b32efdf6-73db-54ca-b386-67b51f9cda22",
+   "fileName": "seg_51_ch6_fbi_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_51_ch6_fbi_rc.mp4",
+   "durationSec": 15.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 11882296
+  },
+  {
+   "mediaId": "b38d4f70-f2b8-5dda-b8df-0be59b5ab432",
+   "fileName": "seg_13_ch2_retelling.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_13_ch2_retelling.mp4",
+   "durationSec": 10.4,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2693480
+  },
+  {
+   "mediaId": "b548f420-3eaa-5282-bc6d-0df5c400f076",
+   "fileName": "seg_53_ch6_fbi_b.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_53_ch6_fbi_b.mp4",
+   "durationSec": 18.6,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 13317181
+  },
+  {
+   "mediaId": "b59d95a0-c72f-5629-9473-0058a4a3c131",
+   "fileName": "seg_46_ch06_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_46_ch06_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 791865
+  },
+  {
+   "mediaId": "b63c878f-6aa9-5ce4-9f6f-9c2e7a752cf9",
+   "fileName": "seg_15_ch2_adapt_b.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_15_ch2_adapt_b.mp4",
+   "durationSec": 17.033,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4607538
+  },
+  {
+   "mediaId": "b67758bd-06e0-58a3-b925-32be91de21c9",
+   "fileName": "seg_03_co_monster.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_03_co_monster.mp4",
+   "durationSec": 5.967,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 918800
+  },
+  {
+   "mediaId": "b8e86e8e-c495-5546-9e36-6c931c2458eb",
+   "fileName": "vo_ch7_b.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch7_b.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "c12893fb-0250-5d4e-8714-596b5d66a4fe",
+   "fileName": "music.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/music.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "c1939e36-e773-504d-b4f4-f9fb809fc96a",
+   "fileName": "vo_ch7_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch7_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "c23fe164-aeca-568b-ad96-d34f721439b7",
+   "fileName": "seg_07_ch1_monster_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_07_ch1_monster_rc.mp4",
+   "durationSec": 20.467,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4340864
+  },
+  {
+   "mediaId": "c3870b3b-f8be-5305-aeed-115b9b1f78fe",
+   "fileName": "seg_55_ch07_timeline.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_55_ch07_timeline.mp4",
+   "durationSec": 10.2,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2086685
+  },
+  {
+   "mediaId": "c41cbfb4-b0b9-51bd-90bf-e2216017a72c",
+   "fileName": "seg_06_ch1_monster_br.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_06_ch1_monster_br.mp4",
+   "durationSec": 22.6,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 5623826
+  },
+  {
+   "mediaId": "c4667cd4-5f4d-5e40-a868-3056ebc07d0c",
+   "fileName": "seg_28_ch4_hangup.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_28_ch4_hangup.mp4",
+   "durationSec": 19.866,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 8729540
+  },
+  {
+   "mediaId": "c611de78-9af7-5f3b-86d9-b1279a4ed0c9",
+   "fileName": "vo_ch5_d2.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch5_d2.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "c9274007-8a5e-5b0f-b45a-b21aae1fdb0a",
+   "fileName": "seg_32_ch4_streameru.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_32_ch4_streameru.mp4",
+   "durationSec": 9.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2332416
+  },
+  {
+   "mediaId": "cad5b67a-5c18-540c-a239-c7bbad599230",
+   "fileName": "vo_ch9.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch9.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "cb12d17f-96e2-579d-8910-9d09a266eb09",
+   "fileName": "vo_ch8_b2.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch8_b2.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "cb5ced5d-5d58-53c8-add9-ed984a00bf10",
+   "fileName": "vo_ch1_b.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch1_b.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "cc99c9c5-d2b9-5a6c-ab18-ed3a021b604a",
+   "fileName": "seg_14_ch2_dragging.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_14_ch2_dragging.mp4",
+   "durationSec": 9.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2161055
+  },
+  {
+   "mediaId": "cd434bd2-adfe-5820-a5c8-25d81c74f7ee",
+   "fileName": "seg_20_ch3_arrival_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_20_ch3_arrival_rc.mp4",
+   "durationSec": 15.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 14517089
+  },
+  {
+   "mediaId": "cd5ddc85-304c-5cce-8447-a5555cc35442",
+   "fileName": "vo_ch5_d1.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch5_d1.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "cf05e56d-3408-5487-b9ac-8acf3c487e69",
+   "fileName": "seg_29_ch4_drop.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_29_ch4_drop.mp4",
+   "durationSec": 15.533,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 8034768
+  },
+  {
+   "mediaId": "cf93e1b7-1e6f-5e71-9a58-d0bc339c3f83",
+   "fileName": "r_ari.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_ari.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "d0bfc011-c9b7-5a9d-bde9-485e9e2d6ed7",
+   "fileName": "vo_ch3_c.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch3_c.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "d58569bd-0651-5698-91f2-e85396570d54",
+   "fileName": "seg_08_ch1_complex.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_08_ch1_complex.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 2005931
+  },
+  {
+   "mediaId": "dbce9a5e-6205-5352-81f9-362cee5caacd",
+   "fileName": "seg_64_ch8_banks_rc.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_64_ch8_banks_rc.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 3232964
+  },
+  {
+   "mediaId": "ddab141e-a735-541e-8d3d-222aae951568",
+   "fileName": "seg_41_ch5_jresp_b1.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_41_ch5_jresp_b1.mp4",
+   "durationSec": 10.8,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 6428315
+  },
+  {
+   "mediaId": "decfa0e1-e682-5caa-8ab2-cd8f5225e74e",
+   "fileName": "r_flash.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_flash.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "e52f8ec4-2b3b-5f0f-929f-84fdf09d5a69",
+   "fileName": "seg_47_ch6_gypsy_a.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_47_ch6_gypsy_a.mp4",
+   "durationSec": 8.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 3133894
+  },
+  {
+   "mediaId": "e6c68996-31b3-5c49-b7cf-c1bfcc54e790",
+   "fileName": "vo_ch6_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch6_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "ecb3ca8f-2eaf-579e-babe-da5dd858fded",
+   "fileName": "vo_ch5_b.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch5_b.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "ed4c1b23-ec83-547f-8eb9-9fcc001c32c3",
+   "fileName": "seg_02_co_wheel.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_02_co_wheel.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 4084669
+  },
+  {
+   "mediaId": "edcc2d7e-570d-5324-873a-a2209211a01e",
+   "fileName": "seg_26_ch04_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_26_ch04_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 828957
+  },
+  {
+   "mediaId": "f0b508e6-b067-5e44-82c8-043b7b37691f",
+   "fileName": "r_monster.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_monster.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "f1ba3ec1-b436-5d3e-a5be-b466ce259093",
+   "fileName": "seg_11_ch02_card.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_11_ch02_card.mp4",
+   "durationSec": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 814134
+  },
+  {
+   "mediaId": "f22855f8-573d-5dbe-897f-f8a0823b3a91",
+   "fileName": "vo_ch3_a.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch3_a.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "f31b9559-b31a-5cfe-ab3b-07045bec89f1",
+   "fileName": "seg_12_ch2_adapt_a.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_12_ch2_adapt_a.mp4",
+   "durationSec": 4.1,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 1369574
+  },
+  {
+   "mediaId": "f3910c56-c805-5863-a6c1-1dec773f33c5",
+   "fileName": "seg_42_ch5_jfilter.mp4",
+   "type": "video",
+   "sourcePath": "assembly/segments/seg_42_ch5_jfilter.mp4",
+   "durationSec": 10.0,
+   "width": 1920,
+   "height": 1080,
+   "sizeBytes": 5483455
+  },
+  {
+   "mediaId": "f7292c33-31e7-507e-894e-b2aeeb044015",
+   "fileName": "r_arrival.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/r_arrival.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  },
+  {
+   "mediaId": "fb2caac1-f7b6-5d65-a8f2-edea1daa0048",
+   "fileName": "vo_ch8_b1.wav",
+   "type": "audio",
+   "sourcePath": "assembly/placed/vo_ch8_b1.wav",
+   "durationSec": 904.398,
+   "width": null,
+   "height": null,
+   "sizeBytes": 173644570
+  }
+ ]
+}
