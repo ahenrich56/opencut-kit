@@ -31,6 +31,10 @@ export function Header() {
 
 	const links = [
 		{
+			label: "Watch",
+			href: "/watch",
+		},
+		{
 			label: "Roadmap",
 			href: "/roadmap",
 		},
